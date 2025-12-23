@@ -5,8 +5,6 @@ yarn-debug.log*
 yarn-error.log*
 
 # Environment variables
-.env
-.env.local
 .env.development.local
 .env.test.local
 .env.production.local
@@ -47,10 +45,8 @@ jspm_packages/
 .yarn-integrity
 
 # dotenv environment variables file
-.env
 
 # IDE files
-.vscode/
 .idea/
 *.swp
 *.swo
@@ -82,3 +78,4 @@ uploads/
 
 # Docker secrets
 env_docker
+config.bat
